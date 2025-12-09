@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<h1> Avaliação prof Renan</h1>
+ 
+  
+<div class="exercicio">
+    <h2>3 – Média de 5 pessoas</h2>
+    <button onclick="ex3()">Executar</button>
+</div>
+<script>
+function ex3() {
+    const n1 = Number(prompt("Peso 1:"));
+    const n2 = Number(prompt("Peso 2:"));
+    const n3 = Number(prompt("Peso 3:"));
+    const n4 = Number(prompt("Peso 4:"));
+    const n5 = Number(prompt("Peso 5:"));
+
+    const media = (n1 + n2 + n3 + n4 + n5) / 3;
+    alert("Resultado: " + (n1 + n2 + n3 + n5) /5 );
+    //Como eu sou burro pra caraio vou ler..
+
+    
+}
+</script>
+
+</script>
+
+<div class="exercicio">
+    <h2>DESAFIO 2 – Calculadora completa</h2>
+    <button onclick="desafio3()">Executar</button>
+</div>
+<script>
+function desafio3() {
+    const a = Number(prompt("Número 1:"));
+    const b = Number(prompt("Número 2:"));
+    const op = prompt("Operação (+ - * /):");
+
+    let r;
+    switch (op) {
+        case "+": r = a + b; break;
+        case "-": r = a - b; break;
+        case "*": r = a * b; break;
+        case "/": r = b !== 0 ? a / b : "Erro: divisão por zero"; break;
+        default: r = "Operação inválida";
+    }
+    alert("Resultado: " + r);
+}
+</script>
+
+<div class="exercicio">
+    <h2>5 – Verificar se número é positivo, negativo ou zero</h2>
+    <button onclick="ex3()">Executar</button>
+</div>
+<script>
+function ex3() {
+    const n = Number(prompt("Digite um número:"));
+    if (n > 0) alert("Positivo");
+    else if (n < 0) alert("Negativo");
+    else alert("Zero");
+
+     let msg = "";
+    for (let i = 10; i <= 10; i++);
+    alert(msg);
+}
+</script>  
+    
+</body>
+</html>
